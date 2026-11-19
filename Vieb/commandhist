@@ -175,3 +175,6 @@ close
 buffer 1
 tabnew
 close
+quitall
+close
+buffer 12
