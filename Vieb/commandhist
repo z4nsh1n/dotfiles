@@ -178,3 +178,11 @@ close
 quitall
 close
 buffer 12
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+tabnew
