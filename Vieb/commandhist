@@ -175,3 +175,52 @@ close
 buffer 1
 tabnew
 close
+tabnew
+close
+tabnew
+close
+tabnew
+downloads
+close
+tabnew
+close
+buffer 22
+buffer 0
+buffer 1
+buffer 2
+buffer 3
+tabnew
+close
+tabnew
+help follow
+close
+tabnew
+close
+only
+close
+only
+close
+tabnew
+help
+internaldevtools
+help v_w
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+tabnew
+close
+buffer 5
+tabnew
+close
+tabnew
+close
