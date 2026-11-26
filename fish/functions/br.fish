@@ -1,0 +1,1 @@
+/home/zanshin/.local/share/broot/launcher/fish/br.fish
