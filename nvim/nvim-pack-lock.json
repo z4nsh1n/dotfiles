@@ -68,6 +68,10 @@
       "rev": "154eb5ff5b96d0641307113fa385eaf0d36d9796",
       "src": "https://github.com/ellisonleao/gruvbox.nvim"
     },
+    "jacket.nvim": {
+      "rev": "579ab91ba946be5afbc029f420b259f5664f001f",
+      "src": "https://github.com/matteopolak/jacket.nvim"
+    },
     "jai.vim": {
       "rev": "c5c9ec952fb4db2e5d71881dfd2d099c06725e68",
       "src": "https://github.com/rluba/jai.vim"
