@@ -227,3 +227,31 @@ tabnew
 close
 tabnew
 close
+buffer 16
+tabnew
+close
+tabnew
+close
+tabnew
+close
+buffer 0
+buffer 1
+buffer 2
+buffer 3
+close
+tabnew
+close
+buffer 1
+tabnew
+close
+buffer 0
+tabnew
+close
+buffer 0
+tabnew
+close
+tabnew
+close
+set nodarkreader
+set darkreader
+close
