@@ -84,7 +84,7 @@ alias cb="cargo build"
 alias cr="cargo run"
 #
 # export PATH=~/.local/share/coursier/bin:~/.local/share/bob/nvim-bin/:~/.local/bin/:~/.cargo/bin/:~/.zvm/self/:~/.zvm/bin/:~/software/Nim/bin:~/.nimble/bin/:/usr/sbin/$PATH
-set -U fish_user_paths ~/.opam/default/bin/ ~/.ghcup/bin ~/.local/share/coursier/bin ~/.local/share/bob/nvim-bin/ ~/.local/bin/ ~/.cargo/bin/ ~/.zvm/self/ ~/.zvm/bin/ ~/software/Nim/bin ~/.nimble/bin/ $fish_user_paths
+set -U fish_user_paths ~/software/jacket/target/release/ ~/.opam/default/bin/ ~/.ghcup/bin ~/.local/share/coursier/bin ~/.local/share/bob/nvim-bin/ ~/.local/bin/ ~/.cargo/bin/ ~/.zvm/self/ ~/.zvm/bin/ ~/software/Nim/bin ~/.nimble/bin/ $fish_user_paths
 export EDITOR=nvim
 export BROWSER=qutebrowser
 export GOPATH=/home/zanshin/code/go/

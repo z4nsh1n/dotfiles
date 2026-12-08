@@ -93,6 +93,7 @@ vim.api.nvim_create_autocmd("FileType", {
 -- end
 
 -- bit weird, 
+require("config.plugins.jacket")
 require("config.plugins.whichkey")
 require("config.plugins.nvim_dap")
 require("config.plugins.jai")
@@ -178,6 +179,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 -- LSP Servers
 vim.lsp.enable({
   "jai",
+  -- "jailsp",
   "haskell",
   "odin",
   "clojure",
