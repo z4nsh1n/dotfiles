@@ -178,7 +178,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 
 -- LSP Servers
 vim.lsp.enable({
-  "jai",
+  -- "jai",
   -- "jailsp",
   "haskell",
   "odin",

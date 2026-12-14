@@ -55,6 +55,18 @@ dap.adapters.gdb = {
   args = {"--interpreter=dap", "--eval-command", "set print pretty on"}
 }
 
+dap.configurations.jai = {
+  {
+    name = "Launch",
+    type = "gdb",
+    request = "launch",
+    program = function ()
+      return vim.fn.input('path to executable: ', vim.fn.getcwd() .. '/', 'file')
+    end,
+    args = {},
+    -- cwd = "${workspacefolder}",
+  }
+}
 dap.configurations.odin = {
   {
     name = "Launch",
