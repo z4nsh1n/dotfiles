@@ -4,6 +4,8 @@ vim.pack.add({
   {src = "https://github.com/mfussenegger/nvim-dap"},
   {src = "https://github.com/nvim-neotest/nvim-nio"},
   {src = "https://github.com/rcarriga/nvim-dap-ui"},
+  {src = "https://github.com/igorlfs/nvim-dap-view", version = vim.version.range("1.*")  },
+
 })
 
 
@@ -53,6 +55,31 @@ dap.adapters.gdb = {
   type = "executable",
   command = "gdb",
   args = {"--interpreter=dap", "--eval-command", "set print pretty on"}
+}
+
+dap.configurations.jai = {
+  {
+    name = "Launch",
+    type = "gdb",
+    request = "launch",
+    program = function ()
+      return vim.fn.input('path to executable: ', vim.fn.getcwd() .. '/', 'file')
+    end,
+    args = {},
+    -- cwd = "${workspacefolder}",
+  }
+}
+dap.configurations.c = {
+  {
+    name = "Launch",
+    type = "gdb",
+    request = "launch",
+    program = function ()
+      return vim.fn.input('path to executable: ', vim.fn.getcwd() .. '/', 'file')
+    end,
+    args = {},
+    -- cwd = "${workspacefolder}",
+  }
 }
 
 dap.configurations.odin = {
