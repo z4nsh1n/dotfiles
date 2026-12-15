@@ -69,6 +69,7 @@ dap.configurations.jai = {
     -- cwd = "${workspacefolder}",
   }
 }
+
 dap.configurations.c = {
   {
     name = "Launch",
