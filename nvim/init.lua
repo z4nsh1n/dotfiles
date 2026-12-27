@@ -1,7 +1,4 @@
 
-require("config.settings")
-require("config.keymap")
-require("config.autocmd")
 
 --
 -- Plugins
@@ -94,7 +91,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
 -- bit weird, 
 require("config.plugins.jacket")
-require("config.plugins.whichkey")
+-- require("config.plugins.whichkey")
 require("config.plugins.nvim_dap")
 require("config.plugins.jai")
 require("config.plugins.kickass")
@@ -110,7 +107,7 @@ require("config.plugins.colors")
 require("config.plugins.blink")
 require("config.plugins.modes")
 require("config.plugins.barbar")
-require("config.plugins.flash")
+-- require("config.plugins.flash")
 -- require("config.plugins.c3")
 require("config.plugins.treesitter")
 require("config.plugins.autopairs")
@@ -180,6 +177,8 @@ vim.api.nvim_create_autocmd('LspAttach', {
 vim.lsp.enable({
   -- "jai",
   -- "jailsp",
+  "nim",
+  "v",
   "haskell",
   "odin",
   "clojure",
@@ -378,10 +377,10 @@ vim.keymap.set('n', "<leader>df", vim.diagnostic.open_float)
 vim.keymap.set('n', "<leader>b", "<cmd>Telescope buffers<cr>")
 -- vim.keymap.set('n', "<space>dq", vim.diagnostic.setqflist)
 vim.keymap.set('n', "<leader>bb", "<cmd>Telescope buffers<cr>")
-vim.keymap.set("n", "<c-h>", [[<Esc><C-w>h]])
-vim.keymap.set("n", "<c-l>", [[<Esc><C-w>l]])
-vim.keymap.set("n", "<c-j>", [[<Esc><C-w>j]])
-vim.keymap.set("n", "<c-k>", [[<Esc><C-w>k]])
+vim.keymap.set("n", "<a-h>", [[<Esc><C-w>h]])
+vim.keymap.set("n", "<a-l>", [[<Esc><C-w>l]])
+vim.keymap.set("n", "<a-j>", [[<Esc><C-w>j]])
+vim.keymap.set("n", "<a-k>", [[<Esc><C-w>k]])
 
 -- insert mappings
 vim.keymap.set('i', '<C-s>', "<esc>:w<cr>")

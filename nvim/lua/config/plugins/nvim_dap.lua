@@ -1,16 +1,22 @@
 vim.pack.add({
   -- {src = "https://github.com/igorlfs/nvim-dap-view", version = vim.version.range("1.*")  },
-  -- {src = "https://github.com/igorlfs/nvim-dap-view"},
+  {src="https://github.com/folke/neodev.nvim"},
+  {src = "https://github.com/igorlfs/nvim-dap-view"},
   {src = "https://github.com/mfussenegger/nvim-dap"},
   {src = "https://github.com/nvim-neotest/nvim-nio"},
   {src = "https://github.com/rcarriga/nvim-dap-ui"},
-  {src = "https://github.com/igorlfs/nvim-dap-view", version = vim.version.range("1.*")  },
+  {src = "https://github.com/theHamsta/nvim-dap-virtual-text"},
+  -- {src = "https://github.com/igorlfs/nvim-dap-view", version = vim.version.range("1.*")  },
 
 })
 
 
 local dap = require('dap')
-require("dapui").setup({})
+local ui = require("dapui")
+local dap_virtual_text = require("nvim-dap-virtual-text")
+
+dap_virtual_text.setup({})
+ui.setup()
 
 vim.keymap.set('n', '<leader>s', function() require('dapui').float_element("scopes", {enter=true}) end)
 vim.keymap.set('n', '<leader>m', function() require('dapui').float_element("repl", {enter=true}) end)
@@ -55,6 +61,19 @@ dap.adapters.gdb = {
   type = "executable",
   command = "gdb",
   args = {"--interpreter=dap", "--eval-command", "set print pretty on"}
+}
+
+dap.configurations.c3 = {
+  {
+    name = "Launch",
+    type = "gdb",
+    request = "launch",
+    program = function ()
+      return vim.fn.input('path to executable: ', vim.fn.getcwd() .. '/', 'file')
+    end,
+    args = {},
+    -- cwd = "${workspacefolder}",
+  }
 }
 
 dap.configurations.jai = {

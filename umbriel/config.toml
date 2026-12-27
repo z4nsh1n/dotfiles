@@ -27,7 +27,8 @@ files = []
 #
 [general]
 # autostart = ["noctalia", "kitty"]
-autostart = ["swaybg -m stretch -i \"/home/zanshin/wallpapers/programmer-quotes-3840x2160-18794.jpg\""]
+
+autostart = [swaybg -m stretch -i \"/home/zanshin/wallpapers/programmer-quotes-3840x2160-18794.jpg\""]
 mod_key = "Super"
 xwayland = true
 # Sharp X11 apps and games on scaled outputs; they see physical resolutions.

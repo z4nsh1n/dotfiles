@@ -4,6 +4,7 @@ vim.g.maplocalleader = " "
 
 
 -- Normal mode
+vim.keymap.set("n", "<leader>q", ":q<cr>", {desc="close buffer"})
 vim.keymap.set("n", "<leader>gO", "<cmd>Telescope lsp_document_symbols<cr>", {desc="Document symbols"})
 vim.keymap.set("n", "<leader>fb", "<cmd>Telescope current_buffer_fuzzy_find<cr>", {desc="current buffer fuzzy find"})
 vim.keymap.set("n", "<leader>lg", "<cmd>Telescope live_grep<cr>", {desc="live grep"})
